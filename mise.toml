@@ -5,7 +5,7 @@
 # The Swift toolchain itself is not pinned by mise: on macOS it belongs to Xcode, so `mise run doctor` asserts the version instead.
 
 [tools]
-ripgrep = "15.2.0"
+ripgrep = "16.0.0"
 swiftlint = "0.65.1"
 # macOS only, and mise installs the whole set on every runner: an Ubuntu job asking for this fails before it reaches the gate it was there to run.
 periphery = { version = "3.8.0", os = ["macos"] }
